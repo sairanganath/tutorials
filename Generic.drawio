@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="lPQH9BpNKLgh_d3u9Yto">
-    <mxGraphModel dx="1492" dy="729" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1821" dy="890" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -126,9 +126,6 @@
         </mxCell>
         <mxCell id="leg3" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontSize=10;fontColor=#526675;" value="Core component" vertex="1">
           <mxGeometry height="20" width="173" x="648" y="816" as="geometry" />
-        </mxCell>
-        <mxCell id="foot" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontSize=10;fontStyle=2;fontColor=#526675;" value="Out of scope: catalogue, pricing, payments and order service call the stock APIs and consume stock events." vertex="1">
-          <mxGeometry height="20" width="764" x="40" y="850" as="geometry" />
         </mxCell>
         <mxCell id="cha0" edge="1" parent="1" source="ch0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#647f94;endArrow=block;endFill=1;endSize=6;fontSize=10;fontStyle=2;fontColor=#526675;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.33;entryY=0;" target="ad0" value="">
           <mxGeometry relative="1" as="geometry">
